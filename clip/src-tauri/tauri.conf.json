@@ -16,8 +16,8 @@
         "label": "popup",
         "title": "Clip",
         "url": "index.html",
-        "width": 560,
-        "height": 420,
+        "width": 880,
+        "height": 480,
         "decorations": false,
         "resizable": false,
         "alwaysOnTop": true,
@@ -33,6 +33,18 @@
         "height": 520,
         "minWidth": 600,
         "minHeight": 400,
+        "center": true,
+        "visible": false
+      },
+      {
+        "label": "update",
+        "title": "Clip のアップデート",
+        "url": "update.html",
+        "width": 440,
+        "height": 180,
+        "decorations": false,
+        "resizable": false,
+        "alwaysOnTop": true,
         "center": true,
         "visible": false
       }
